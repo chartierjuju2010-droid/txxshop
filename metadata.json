@@ -1,0 +1,6 @@
+{
+  "name": "TX shop",
+  "description": "Vitrine interactive élégante en noir et blanc pour TX shop, avec catalogue d'articles et système de génération de commandes pour tickets Discord.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
