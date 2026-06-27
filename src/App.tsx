@@ -749,12 +749,9 @@ export default function App() {
               <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full blur-3xl pointer-events-none" />
               
               <div className="flex-1 space-y-3 text-center md:text-left">
-                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-neutral-900 border border-neutral-800 text-xs text-neutral-400 font-mono">
-                  <Sparkles className="w-3.5 h-3.5 text-yellow-400" />
-                  <span>Boutique Vitrine Interactive</span>
-                </div>
+
                 <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
-                  Bienvenue sur <span className="underline decoration-neutral-600 decoration-wavy">TX shop</span>
+                  Bienvenue sur <span>TX shop</span>
                 </h2>
               </div>
 
